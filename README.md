@@ -11,6 +11,10 @@ El punto de encuentro de la Comunidad Wargames dentro del juego: quién está co
 > [!NOTE]
 > **[Descargar la versión 7.1.1](https://github.com/kiljaiden/WargamesSuite/releases/latest)**
 
+<p align="center">
+  <img src="captura.png" alt="Wargames Suite en el juego" width="900">
+</p>
+
 ## Funciones
 
 ### Comunidad
