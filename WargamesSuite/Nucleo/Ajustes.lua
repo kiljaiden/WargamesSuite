@@ -10,6 +10,9 @@ local C = UI.C
 
 -- letra del Cuartel y sus ventanas (Nucleo/Letra.lua): W.db.letra = { font, letra }
 local LT = select(2, ...).Letra
+UI.Letra = LT      -- para las barras de Piezas.lua
+LT.hayBarras = true
+LT.escalaPropia = { leer = function() return W.db.window.scale or 1 end, poner = function(v) W.db.window.scale = v; Libro.Escala() end }
 LT:Init(function()
     if not W.db then return nil end
     W.db.letra = W.db.letra or {}

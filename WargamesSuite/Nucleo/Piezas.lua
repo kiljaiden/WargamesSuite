@@ -378,6 +378,7 @@ function UI.Barra(p, w, h, col)
     UI.Panel(f, C.sunk, { 0.20, 0.23, 0.29 })
     local b = f:CreateTexture(nil, "ARTWORK"); b:SetTexture(T.bar or WHITE); b:SetPoint("TOPLEFT", 1, -1); b:SetPoint("BOTTOMLEFT", 1, 1)
     col = col or C.rune; b:SetVertexColor(col[1], col[2], col[3], 1)
+    if UI.Letra and UI.Letra.Barra then UI.Letra:Barra(b) end
     f.t = UI.Text(f, 10, { 1, 1, 1 }, "body", "OUTLINE"); f.t:SetPoint("CENTER", 0, 0)
     function f:Set(v, max, txt)
         local k = (max and max > 0) and math.min(1, math.max(0, v / max)) or 0

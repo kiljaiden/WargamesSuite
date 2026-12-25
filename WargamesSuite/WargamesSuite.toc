@@ -4,7 +4,7 @@
 ## Notes-esES: El Cuartel de la Comunidad Wargames: Red Wargames, tablón, agenda, reclutamiento, vigía de versiones, marcador, torneos, Salón de la Fama, GearScore, BiS, personajes y colecciones. Escribe /wgs.
 ## Notes-esMX: El Cuartel de la Comunidad Wargames: Red Wargames, tablón, agenda, reclutamiento, vigía de versiones, marcador, torneos, Salón de la Fama, GearScore, BiS, personajes y colecciones. Escribe /wgs.
 ## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
-## Version: 7.1.1
+## Version: 7.1.2
 ## X-Website: Comunidad Wargames
 ## X-License: Ver README.md (datos BiS: MIT)
 ## X-Credits: Arsenal BiS, BiS-Tooltip, GearScore, BonusScanner, LibSharedMedia-3.0

@@ -383,3 +383,14 @@ section.status = function()
     local d = D()
     return format("%s %d - %d %s", TeamName(1):sub(1, 8), d.scoreA, d.scoreB, TeamName(2):sub(1, 8))
 end
+
+-- Sitios de las ventanas flotantes: JaidenUI+ los lee y los reparte para que nada se pise.
+-- Cada uno: { id, nombre, ctx = "siempre"|"banda"|"jcj"|"mundo", w, h, marco(), esc(), leer(), poner(pos) }; pos = { punto, relativo, x, y } o nil (de serie)
+do
+	local E = _G.WargamesEstilo or {}; _G.WargamesEstilo = E; E.sitios = E.sitios or {}
+	E.sitios.WargamesSuite = function()
+		if not (W.db and W.db.wargames) then return {} end
+		return { { id = "marcador", nombre = "Marcador", ctx = "jcj", w = 320, h = 150, marco = function() return frame end, esc = function() return D().scale or 1 end,
+			leer = function() return D().point end, poner = function(p) D().point = p; if frame then M:Apply() end end } }
+	end
+end

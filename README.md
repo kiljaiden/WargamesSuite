@@ -6,10 +6,10 @@
 
 El punto de encuentro de la Comunidad Wargames dentro del juego: quién está conectado, qué noticias hay, qué eventos vienen y cómo va cada torneo.
 
-![versión](https://img.shields.io/badge/versión-7.1.1-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
+![versión](https://img.shields.io/badge/versión-7.1.2-blue) ![WoW](https://img.shields.io/badge/WoW-3.3.5a-orange) ![idioma](https://img.shields.io/badge/idioma-español-green)
 
 > [!NOTE]
-> **[Descargar la versión 7.1.1](https://github.com/kiljaiden/WargamesSuite/releases/latest)**
+> **[Descargar la versión 7.1.2](https://github.com/kiljaiden/WargamesSuite/releases/latest)**
 
 <p align="center">
   <img src="captura.png" alt="Wargames Suite en el juego" width="900">
