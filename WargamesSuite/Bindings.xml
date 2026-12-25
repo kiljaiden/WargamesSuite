@@ -1,0 +1,14 @@
+<Bindings>
+	<Binding name="WARGAMESSUITE_TOGGLE" header="WARGAMESSUITE">
+		WGS:Toggle()
+	</Binding>
+	<Binding name="WARGAMESSUITE_RED">
+		WGS:Show("red")
+	</Binding>
+	<Binding name="PATHWATCHMEDIA_MOUNT">
+		if PathwatchMedia_RandomMount then PathwatchMedia_RandomMount() end
+	</Binding>
+	<Binding name="WARGAMESSUITE_MASCOTA">
+		if WGS.Mascotas then WGS.Mascotas:Aleatoria() end
+	</Binding>
+</Bindings>

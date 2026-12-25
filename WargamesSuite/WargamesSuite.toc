@@ -1,0 +1,61 @@
+## Interface: 30300
+## Title: |cff6bd6ffWargames|r |cffdc2a1fSuite|r
+## Notes: The Wargames community HQ: community network, news board, calendar, recruitment, version watch, scoreboard, tournaments, hall of fame, GearScore, BiS, characters and collections.
+## Notes-esES: El Cuartel de la Comunidad Wargames: Red Wargames, tablón, agenda, reclutamiento, vigía de versiones, marcador, torneos, Salón de la Fama, GearScore, BiS, personajes y colecciones. Escribe /wgs.
+## Notes-esMX: El Cuartel de la Comunidad Wargames: Red Wargames, tablón, agenda, reclutamiento, vigía de versiones, marcador, torneos, Salón de la Fama, GearScore, BiS, personajes y colecciones. Escribe /wgs.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 7.1.1
+## X-Website: Comunidad Wargames
+## X-License: Ver README.md (datos BiS: MIT)
+## X-Credits: Arsenal BiS, BiS-Tooltip, GearScore, BonusScanner, LibSharedMedia-3.0
+## OptionalDeps: WargamesSuiteLite, LibStub, LibDataBroker-1.1, LibSharedMedia-3.0, SharedMedia, Centinela, Centinela_UI, EternalReapers, ArsenalBiS, PathwatchRaidTools, GearScore, GearScore2, GearScoreLite, BonusScanner
+## SavedVariables: WargamesSuiteDB, PathwatchMediaDB, PathwatchBisDB, PathwatchMountDB
+
+Canal.lua
+Puente.lua
+Nucleo\Tema.lua
+Nucleo\Letra.lua
+Libs\embeds.xml
+
+Nucleo\Core.lua
+Nucleo\Piezas.lua
+Data\GearScoreTablas.lua
+Data\Encantamientos.lua
+Personaje\Escaner.lua
+
+Medios\Core\Init.lua
+Medios\Locales\Locale.lua
+Medios\Locales\esES.lua
+Medios\Locales\esMX.lua
+Medios\Core\Theme.lua
+Medios\Media\Media.lua
+
+Nucleo\Cuartel.lua
+Nucleo\Puentes.lua
+Nucleo\Red.lua
+Nucleo\Inicio.lua
+Nucleo\Ajustes.lua
+
+Comunidad\Red.lua
+Comunidad\Tablon.lua
+Comunidad\Agenda.lua
+Comunidad\Reclutamiento.lua
+Comunidad\Versiones.lua
+
+Arena\Torneo.lua
+Arena\TorneoUI.lua
+Arena\Marcador.lua
+Arena\Fama.lua
+
+Personaje\GearScore.lua
+Personaje\Personajes.lua
+Personaje\Mascotas.lua
+
+Medios\Modules\Mount.lua
+Medios\Modules\BiS\classes.lua
+Medios\Modules\BiS\horde_to_ali.lua
+Medios\Modules\BiS\Loot_Sources.lua
+Medios\Modules\BiS\Fuente_wowtbc.lua
+Medios\Modules\BiS\Fuente_wh.lua
+Medios\Modules\BiS\Fuente_vintage.lua
+Medios\Modules\BiS.lua
