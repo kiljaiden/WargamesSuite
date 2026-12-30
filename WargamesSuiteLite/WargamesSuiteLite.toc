@@ -1,0 +1,26 @@
+## Interface: 30300
+## Title: |cff6bd6ffWargames|r |cffdc2a1fSuite|r |cff33bfffLite|r
+## Notes: La comunidad en una ventana pequeña: Red Wargames, tablón, agenda, GearScore y marcador. Si la Suite completa está activada, se queda en reposo.
+## Author: Creado por Don Arequipa - Líder de la Comunidad Wargames
+## Version: 1.0.2
+## IconTexture: Interface\AddOns\WargamesSuiteLite\Media\Logo
+## SavedVariables: WargamesSuiteLiteDB, WargamesSuiteLiteDBPuente
+## X-License: Todos los derechos reservados (ver LICENCIA.txt)
+
+Inicio.lua
+Canal.lua
+Nucleo\Tema.lua
+Nucleo\Letra.lua
+Nucleo\Core.lua
+Nucleo\Piezas.lua
+Data\GearScoreTablas.lua
+Data\Encantamientos.lua
+Personaje\Escaner.lua
+Nucleo\Red.lua
+Comunidad\Tablon.lua
+Comunidad\Agenda.lua
+Arena\Marcador.lua
+Personaje\GearScore.lua
+SuitePaleta.lua
+UI\Interfaz.lua
+Suite.lua

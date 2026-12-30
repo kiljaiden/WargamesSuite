@@ -1,0 +1,3 @@
+if WargamesSuiteLite.reposo then return end local _, ns = ...
+ns.PALETA = { bg = { 0.045, 0.050, 0.064 }, rail = { 0.026, 0.030, 0.040 }, card = { 0.075, 0.085, 0.105 }, cardHi = { 0.120, 0.137, 0.170 }, line = { 0.170, 0.190, 0.235 }, lineHi = { 0.330, 0.375, 0.450 },
+  accent = { 0.80, 0.17, 0.13 }, gold = { 0.42, 0.84, 1.00 } }
